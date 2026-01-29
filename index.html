@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>FMKU Beratung – Termin buchen</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Calendly Script -->
+    <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <h1>FMKU Beratung</h1>
+    <p>Professionelle Beratung für Selbständige</p>
+    <a href="#termin" class="btn">Termin buchen</a>
+</header>
+
+<section id="ueber-mich">
+    <h2>Über mich</h2>
+    <p>
+        Ich bin selbständiger FMKU-Berater und unterstütze meine Kunden
+        bei finanzieller Planung, Absicherung und langfristigen Lösungen.
+    </p>
+</section>
+
+<section id="termin">
+    <h2>Termin vereinbaren</h2>
+
+    <!-- Calendly Inline Widget -->
+    <div 
+        class="calendly-inline-widget"
+        data-url="https://calendly.com/kitzhofer/fmku-beratung"
+        style="min-width:320px;height:700px;">
+    </div>
+</section>
+
+<section id="kontakt">
+    <h2>Kontakt</h2>
+    <p>E-Mail: kontakt@deine-domain.de</p>
+    <p>Telefon: 0123 456789</p>
+</section>
+
+<footer>
+    <a href="#">Impressum</a> | <a href="#">Datenschutz</a>
+</footer>
+
+<script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+<script src="script.js"></script>
+</body>
+</html>
